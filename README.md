@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hey all, I'm MoroccoRobinson 🧪
 
-<!--
-**MoroccoRobinson/MoroccoRobinson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer who loves space
 
-Here are some ideas to get you started:
+> Hey. Indie hacker, Elixir enjoyer. Enjoys home labs and philosophy. Mostly C. 🚀 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Rust & WebAssembly, C#, TypeScript & React, Elixir, Python & SQL, TypeScript, React & Node.js
+
+### Interests
+
+- clean code
+- databases
+- open source
+
+### Off the clock
+
+- ⚡ I keep a notebook of error messages.
+
+### Off-screen
+
+- Never far from fantasy books
+- A firm believer in good documentation
+
+### These days
+
+- 🧪 Exploring debugging
+- 📍 Around Chengdu, China
+- 📚 Learning C and Bash
+
+### Languages
+
+- Learning Czech & Lithuanian
+
+### Who am I
+
+- 🌱 Learning Danish and French
+- 🔭 Currently building a static site generator
+- 💬 Ask me about side projects
